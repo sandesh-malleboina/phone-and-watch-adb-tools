@@ -1,0 +1,6 @@
+#!/bin/bash
+# adb against the POCO X8, whatever wireless-debugging port it currently uses.
+ADB=~/Desktop/vr/SideQuest-1.4.2/resources/platform-tools/adb
+S=$($ADB devices | awk 'index($1,"192.168.0.10")==1 && $2=="device"{print $1}' | head -1)
+[ -z "$S" ] && { echo "padb: phone not connected" >&2; exit 9; }
+exec $ADB -s "$S" "$@"

@@ -1,0 +1,46 @@
+# Packages switched off for user 0 (pm disable-user). Nothing is uninstalled; tune.sh undo re-enables all of them.
+# Format: package | what it is
+
+# --- assistants and telemetry
+com.samsung.android.bixby.agent | Bixby
+com.samsung.android.bixby.wakeup | "Hi Bixby" listener
+com.google.android.wearable.assistant | Google Assistant
+com.samsung.android.watch.runestone.app | Samsung Customization Service (usage profiling)
+com.samsung.android.dqagent | Samsung device-quality telemetry
+com.sec.android.diagmonagent | Samsung diagnostics reporting
+com.google.android.apps.wearable.retailattractloop | shop demo loop
+
+# --- apps not needed for AOD + health + phone connection
+com.microsoft.office.outlook | Outlook
+com.amazon.mp3 | Amazon Music
+com.truecaller | Truecaller
+com.sec.android.app.sbrowser | Samsung Internet
+com.samsung.android.oneconnect | SmartThings
+com.samsung.android.watch.budscontroller | Galaxy Buds controller
+com.samsung.android.wear.voicerecorder | Voice Recorder
+com.samsung.android.wear.calculator | Calculator
+com.samsung.android.gallery.watch | Gallery
+com.samsung.android.video.wearable | Video player
+com.samsung.android.wear.musictransfer | Music transfer helper
+com.samsung.android.watch.cameracontroller | Camera controller
+com.samsung.android.watch.compass | Compass
+com.samsung.android.watch.worldclock | World clock
+com.samsung.android.app.reminder | Reminder
+com.google.android.apps.maps | Google Maps
+com.sec.android.easyMover | Smart Switch
+com.samsung.android.wear.smartswitchassistant | Smart Switch helper
+
+# --- Samsung Global Goals and its watch faces
+com.samsung.sree | Samsung Global Goals
+com.samsung.sree.classic | Global Goals face
+com.samsung.sree.countdown | Global Goals face
+com.samsung.sree.digital | Global Goals face
+com.samsung.sree.spin | Global Goals face
+
+# --- novelty watch faces (not the active one)
+com.samsung.android.watch.watchface.aremoji | AR Emoji face
+com.samsung.android.watch.watchface.bitmoji | Bitmoji face
+com.samsung.android.watch.watchface.animal | Animal face
+com.samsung.android.watch.watchface.endangeredanimal | Endangered Animal face
+com.samsung.android.watch.watchface.superfiction | Superfiction face
+com.samsung.android.watch.watchface.together | Together face
